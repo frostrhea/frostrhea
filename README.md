@@ -14,8 +14,7 @@
   <h4> My Contributions </h4>
   <img src="https://raw.githubusercontent.com/frostrhea/frostrhea/output/snake.svg" alt="Snake animation"/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=frostrhea&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-stats.vercel.app/api?username=frostrhea&hide_title=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=true&order=1" height="150" alt="stats graph"  />
+
 </div>
 
 <br> </br>
@@ -27,7 +26,6 @@
         <img width="100px" height="100px" src="https://api.badgr.io/public/assertions/JYZ6Rr90SYy34295Cek6Jg/image" alt="30 days of Postman - for developers badge"></a>
     <a href="https://api.badgr.io/public/assertions/U17pS5djQ9SDFHCeQsrAbw">
         <img width="100px" height="100px" src="https://api.badgr.io/public/assertions/U17pS5djQ9SDFHCeQsrAbw/image" alt="Postman API Fundamentals Student Expert Badge"></a>
-    <a href="https://ai-manifesto.dev"><img src="https://ai-manifesto.dev/badge.svg" alt="ai Manifesto Signee"></a>
  
 </blockquote>
 
